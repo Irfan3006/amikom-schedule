@@ -1,0 +1,6 @@
+# robots.txt — Jadwal Perkuliahan AMIKOM Yogyakarta 2026/2027
+
+User-agent: *
+Allow: /
+
+Sitemap: https://amikom-schedule.vercel.app/sitemap.xml

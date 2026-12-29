@@ -1,0 +1,42 @@
+# Jadwal Amikom 2026/2027 — Amikom Jadwal Kuliah Interaktif
+
+> Aplikasi web Jadwal Amikom / Amikom Jadwal perkuliahan interaktif Universitas AMIKOM Yogyakarta (Semester Ganjil TA 2026/2027) dengan indikator kelas real-time, filter angkatan dan kelas gabungan, pencarian toleran typo (fuzzy search), matriks ruang mingguan, serta pencari ruang kosong.
+
+Situs ini berjalan sepenuhnya di sisi klien (client-side) dalam satu berkas HTML mandiri tanpa autentikasi.
+
+## Halaman Utama
+
+- [Jadwal Perkuliahan AMIKOM 2026/2027](https://amikom-schedule.vercel.app/jadwal_amikom_2026_2027.html): Antarmuka pencarian jadwal lengkap mencakup 1.221 sesi kuliah mingguan, 71 ruang & laboratorium, 19 program studi, 3 fakultas, 363 kombinasi dosen, dan 4 angkatan (2023–2026).
+
+## Fitur Utama
+
+- **Tab Hari Ini (Real-time)**: Otomatis aktif pada hari kerja, menampilkan penanda garis `SEKARANG` beserta jam aktif, badge `LIVE` untuk kelas sedang berlangsung, hitung mundur kelas berikutnya, dan pill ringkasan di header.
+- **Semua Jadwal & Pencarian Fuzzy**: Pencarian cepat toleran typo (word-level Levenshtein), mendukung filter kombinasi Hari, Sesi Jam, Ruang, Fakultas, Program Studi, Angkatan (2023–2026 dengan jumlah dinamis), Kelas (+ otomatis menyertakan kelas gabungan di prodi yang sama), dan Jenis (Teori/Praktikum).
+- **Lihat Per Ruang (Matriks)**: Matriks jadwal mingguan per ruang lengkap dengan persentase okupansi, penanda sel sesi sekarang, dan daftar kronologis.
+- **Lihat Per Hari**: Tampilan jadwal per hari yang dapat dikelompokkan berdasarkan sesi jam, ruang, atau program studi dengan indikator `SEKARANG`.
+- **Cek Ruang Kosong**: Menemukan ruang yang tidak terpakai pada hari dan sesi tertentu sekaligus daftar ruang yang sedang digunakan.
+- **Share URL & Export CSV**: Seluruh state filter/tab tersimpan di query string URL (mis. `?tab=all&angkatan=26&kelas=S1TK01`), tersedia tombol Bagikan, Export CSV (UTF-8), Cetak, dan Mode Gelap.
+
+## Parameter URL yang Didukung
+
+- `tab`: `today` | `all` | `room` | `day` | `free`
+- `q`: Kata kunci pencarian fuzzy (mendukung tahun angkatan seperti `2026` dan nama dosen/matkul/ruang)
+- `hari`: `SENIN` | `SELASA` | `RABU` | `KAMIS` | `JUMAT`
+- `jam`: `07:00 - 08:40` | `08:50 - 10:30` | `10:40 - 12:20` | `13:20 - 15:00` | `15:30 - 17:10`
+- `ruang`: Kode ruang (mis. `05.02.01`, `L 7.5.3`)
+- `fak`: Nama fakultas
+- `prodi`: Nama program studi
+- `angkatan`: `23`..`26` atau `2023`..`2026`
+- `kelas`: Kode kelas (mis. `S1TK01`, `tk01`, `D3TI01`, `S1TI01`) — otomatis menyertakan kelas gabungan prodi terkait
+- `tp`: `T` (Teori) | `P` (Praktikum)
+
+## Cakupan Data
+
+- Sumber: Jadwal AMIKOM Yogyakarta (Semester Ganjil TA 2026/2027)
+- Hari aktif: Senin sampai Jumat (5 sesi per hari: 07:00–17:10)
+- Total entri: 1.221 jadwal (42 kode kelas bernomor + kelas gabungan di 19 grup prodi)
+
+## Metadata Teknis
+
+- [Sitemap XML](https://amikom-schedule.vercel.app/sitemap.xml)
+- [Robots Policy](https://amikom-schedule.vercel.app/robots.txt)
