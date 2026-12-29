@@ -6,7 +6,7 @@ Situs ini berjalan sepenuhnya di sisi klien (client-side) dalam satu berkas HTML
 
 ## Halaman Utama
 
-- [Jadwal Perkuliahan AMIKOM 2026/2027](https://amikom-schedule.vercel.app/jadwal_amikom_2026_2027.html): Antarmuka pencarian jadwal lengkap mencakup 1.221 sesi kuliah mingguan, 71 ruang & laboratorium, 19 program studi, 3 fakultas, 363 kombinasi dosen, dan 4 angkatan (2023–2026).
+- [Jadwal Perkuliahan AMIKOM 2026/2027](https://amikom-schedule.vercel.app/): Antarmuka pencarian jadwal lengkap mencakup 1.221 sesi kuliah mingguan, 71 ruang & laboratorium, 19 program studi, 3 fakultas, 363 kombinasi dosen, dan 4 angkatan (2023–2026).
 
 ## Fitur Utama
 
