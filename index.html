@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#5b21b6" />
 <meta name="application-name" content="Jadwal AMIKOM 2026/2027" />
 <meta name="apple-mobile-web-app-title" content="Jadwal AMIKOM" />
-<link rel="canonical" href="https://amikom-schedule.vercel.app" />
+<link rel="canonical" href="https://amikom-schedule.vercel.app/" />
 <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
 
 <!-- Google Search Console Verification -->
@@ -39,7 +39,7 @@
 <meta property="og:site_name" content="Jadwal Amikom 2026/2027" />
 <meta property="og:title" content="Jadwal Amikom 2026/2027 — Amikom Jadwal Kuliah Interaktif" />
 <meta property="og:description" content="Jadwal Amikom &amp; Amikom Jadwal kuliah TA 2026/2027: cari 1.221 sesi (71 ruang, 19 prodi, angkatan 2023–2026) real-time, fuzzy search, kelas gabungan, &amp; ruang kosong." />
-<meta property="og:url" content="https://amikom-schedule.vercel.app" />
+<meta property="og:url" content="https://amikom-schedule.vercel.app/" />
 <meta property="og:image" content="https://amikom-schedule.vercel.app/og-image.png" />
 <meta property="og:image:type" content="image/png" />
 <meta property="og:image:width" content="1200" />
@@ -62,7 +62,7 @@
   "alternateName": ["Jadwal Amikom", "Amikom Jadwal", "Jadwal Perkuliahan AMIKOM Yogyakarta"],
   "keywords": "Jadwal Amikom, Amikom Jadwal, jadwal kuliah amikom, jadwal amikom 2026 2027, jadwal perkuliahan amikom yogyakarta, ruang kosong amikom",
   "description": "Jadwal Amikom & Amikom Jadwal perkuliahan interaktif Universitas AMIKOM Yogyakarta Semester Ganjil TA 2026/2027 dengan timeline real-time, fuzzy search, filter angkatan & kelas gabungan, matriks ruang mingguan, dan pencari ruang kosong.",
-  "url": "https://amikom-schedule.vercel.app",
+  "url": "https://amikom-schedule.vercel.app/",
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "Web",
   "inLanguage": "id-ID",
@@ -72,6 +72,64 @@
     "price": "0",
     "priceCurrency": "IDR"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jadwal Amikom 2026/2027",
+  "alternateName": ["Jadwal Amikom", "Amikom Jadwal"],
+  "url": "https://amikom-schedule.vercel.app/",
+  "inLanguage": "id-ID",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://amikom-schedule.vercel.app/?tab=all&q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Bagaimana cara mencari jadwal dosen di AMIKOM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ketik nama dosen (misalnya Kusrini atau Andi Sunyoto) di kolom pencarian fuzzy tab Semua Jadwal, atau buka halaman Direktori Dosen di /dosen/ untuk melihat halaman jadwal mengajar khusus setiap dosen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bagaimana melihat jadwal per mata kuliah, program studi, atau ruang?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gunakan filter Program Studi, Angkatan, Kelas, atau Ruang di aplikasi interaktif, atau jelajahi halaman statis di /prodi/, /matkul/, dan /ruang/ yang berisi tabel jadwal lengkap dan matriks mingguan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bagaimana cara cek ruang kuliah kosong di AMIKOM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Buka tab Cek Ruang Kosong lalu pilih Hari dan Sesi Jam (otomatis terisi waktu aktif di hari kerja). Daftar ruang kosong beserta tabel ruang terpakai langsung ditampilkan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Apa maksud filter Kelas (+ gabungan)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Saat Anda memilih satu kode kelas seperti TK01, aplikasi menampilkan jadwal kelas S1TK01 beserta seluruh kelas gabungan tanpa nomor kelas di program studi yang sama (S1TK-*), sehingga jadwal kuliah Anda tetap lengkap."
+      }
+    }
+  ]
 }
 </script>
 <style>
@@ -1120,6 +1178,101 @@
     .topbar-actions .btn { font-size: 12px; padding: 7px 8px; }
     .free-room-name { font-size: 13px; }
   }
+  /* ===== NEW: SEO Directory & FAQ ===== */
+  .seo-directory {
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .seo-dir-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 16px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+  }
+  .seo-dir-head h2 { font-size: 14.5px; font-weight: 800; color: var(--text); }
+  .seo-dir-head a { font-size: 12.5px; font-weight: 600; color: var(--primary-text); text-decoration: none; }
+  .seo-dir-head a:hover { text-decoration: underline; }
+  .seo-dir-body { padding: 14px 16px; display: flex; flex-direction: column; gap: 12px; }
+  .seo-dir-group h3 { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); margin-bottom: 7px; }
+  .seo-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .seo-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border-strong);
+    text-decoration: none;
+    touch-action: manipulation;
+  }
+  .seo-chip:hover { border-color: var(--primary); color: var(--primary-text); }
+  .seo-hub-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+    gap: 8px;
+  }
+  .seo-hub-card {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    text-decoration: none;
+    color: var(--text);
+    touch-action: manipulation;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .seo-hub-card:hover { border-color: var(--primary); }
+  .seo-hub-card strong { font-size: 13px; color: var(--primary-text); }
+  .seo-hub-card span { font-size: 11.5px; color: var(--text-muted); }
+  .seo-faq details {
+    border-bottom: 1px solid var(--border);
+    padding: 8px 0;
+  }
+  .seo-faq details:last-child { border-bottom: none; padding-bottom: 0; }
+  .seo-faq summary {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 13.5px;
+    color: var(--text);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    min-height: 40px;
+    touch-action: manipulation;
+  }
+  .seo-faq summary::after {
+    content: '+';
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-text);
+    flex-shrink: 0;
+  }
+  .seo-faq details[open] summary::after { content: '\2212'; }
+  .seo-faq summary::-webkit-details-marker { display: none; }
+  .seo-faq p { font-size: 13px; color: var(--text-muted); margin-top: 6px; line-height: 1.5; }
+  @media (max-width: 640px) {
+    .seo-hub-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+    .seo-hub-card { padding: 9px 10px; }
+    .seo-chip { padding: 7px 11px; font-size: 12px; }
+    .seo-dir-head { padding: 11px 13px; }
+    .seo-dir-body { padding: 12px 13px; }
+  }
+  @media print { .seo-directory { display: none !important; } }
 </style>
 </head>
 <body>
@@ -1335,6 +1488,70 @@
       </div>
     </div>
     <div id="freeResults"></div>
+  </section>
+
+  <!-- SEO DIRECTORY & FAQ (CRAWLABLE INTERNAL LINKS) -->
+  <section class="seo-directory" aria-label="Direktori Jadwal Perkuliahan AMIKOM">
+    <div class="card">
+      <div class="seo-dir-head">
+        <h2>Direktori Jadwal Amikom 2026/2027 (Halaman Lengkap)</h2>
+        <span style="font-size:12px;color:var(--text-muted);">1.221 jadwal &bull; 19 prodi &bull; 278 dosen &bull; 381 matkul &bull; 127 kelas &bull; 71 ruang</span>
+      </div>
+      <div class="seo-dir-body">
+        <div class="seo-hub-links">
+          <a class="seo-hub-card" href="/prodi/"><strong>Program Studi</strong><span>19 halaman prodi</span></a>
+          <a class="seo-hub-card" href="/dosen/"><strong>Jadwal Dosen</strong><span>278 halaman dosen</span></a>
+          <a class="seo-hub-card" href="/matkul/"><strong>Mata Kuliah</strong><span>381 halaman matkul</span></a>
+          <a class="seo-hub-card" href="/kelas/"><strong>Per Kelas</strong><span>127 kelas + gabungan</span></a>
+          <a class="seo-hub-card" href="/ruang/"><strong>Ruang &amp; Lab</strong><span>71 matriks ruang</span></a>
+          <a class="seo-hub-card" href="/ruang-kosong/"><strong>Ruang Kosong</strong><span>25 sesi mingguan</span></a>
+          <a class="seo-hub-card" href="/hari/"><strong>Per Hari</strong><span>Senin &ndash; Jumat</span></a>
+          <a class="seo-hub-card" href="/angkatan/"><strong>Per Angkatan</strong><span>2023 &ndash; 2026</span></a>
+        </div>
+        <div class="seo-dir-group">
+          <h3>Program Studi (19)</h3>
+          <div class="seo-chips"><a class="seo-chip" href="/prodi/akuntansi/">Akuntansi</a><a class="seo-chip" href="/prodi/arsitektur/">Arsitektur</a><a class="seo-chip" href="/prodi/bachelor-communication-science/">Bachelor Communication Science</a><a class="seo-chip" href="/prodi/bachelor-informatics/">Bachelor Informatics</a><a class="seo-chip" href="/prodi/bachelor-information-system/">Bachelor Information System</a><a class="seo-chip" href="/prodi/bachelor-information-technology/">Bachelor Information Technology</a><a class="seo-chip" href="/prodi/ekonomi/">Ekonomi</a><a class="seo-chip" href="/prodi/geografi/">Geografi</a><a class="seo-chip" href="/prodi/hubungan-internasional/">Hubungan Internasional</a><a class="seo-chip" href="/prodi/ilmu-komunikasi/">Ilmu Komunikasi</a><a class="seo-chip" href="/prodi/ilmu-pemerintahan/">Ilmu Pemerintahan</a><a class="seo-chip" href="/prodi/informatika/">Informatika</a><a class="seo-chip" href="/prodi/kewirausahaan/">Kewirausahaan</a><a class="seo-chip" href="/prodi/manajemen-informatika/">Manajemen Informatika</a><a class="seo-chip" href="/prodi/perencanaan-wilayah-dan-kota/">Perencanaan Wilayah Dan Kota</a><a class="seo-chip" href="/prodi/sistem-informasi/">Sistem Informasi</a><a class="seo-chip" href="/prodi/teknik-informatika/">Teknik Informatika</a><a class="seo-chip" href="/prodi/teknik-komputer/">Teknik Komputer</a><a class="seo-chip" href="/prodi/teknologi-informasi/">Teknologi Informasi</a></div>
+        </div>
+        <div class="seo-dir-group">
+          <h3>Hari &amp; Angkatan</h3>
+          <div class="seo-chips"><a class="seo-chip" href="/hari/senin/">Senin</a><a class="seo-chip" href="/hari/selasa/">Selasa</a><a class="seo-chip" href="/hari/rabu/">Rabu</a><a class="seo-chip" href="/hari/kamis/">Kamis</a><a class="seo-chip" href="/hari/jumat/">Jumat</a><a class="seo-chip" href="/angkatan/2026/">Angkatan 2026</a><a class="seo-chip" href="/angkatan/2025/">Angkatan 2025</a><a class="seo-chip" href="/angkatan/2024/">Angkatan 2024</a><a class="seo-chip" href="/angkatan/2023/">Angkatan 2023</a></div>
+        </div>
+        <div class="seo-dir-group">
+          <h3>Dosen Sesi Terbanyak &mdash; <a href="/dosen/" style="text-transform:none;letter-spacing:0;">Lihat semua 278 dosen &rarr;</a></h3>
+          <div class="seo-chips"><a class="seo-chip" href="/dosen/andreas-tri-pamungkas/">Andreas Tri Pamungkas</a><a class="seo-chip" href="/dosen/nurfian-yudhistira/">Nurfian Yudhistira</a><a class="seo-chip" href="/dosen/anggun-anindya-sekarningrum/">Anggun Anindya Sekarningrum</a><a class="seo-chip" href="/dosen/dr-reza-widhar-pahlevi/">Dr. Reza Widhar Pahlevi</a><a class="seo-chip" href="/dosen/kadek-kiki-astria/">Kadek Kiki Astria</a><a class="seo-chip" href="/dosen/mulyadi-erman/">Mulyadi Erman</a><a class="seo-chip" href="/dosen/prof-dr-kusrini/">Prof. Dr. Kusrini</a><a class="seo-chip" href="/dosen/raden-arditya-mutwara-lokita/">Raden Arditya Mutwara Lokita</a><a class="seo-chip" href="/dosen/wajar-bimantoro-suminto/">Wajar Bimantoro Suminto</a><a class="seo-chip" href="/dosen/alvian-alrasid-ajibulloh/">Alvian Alrasid Ajibulloh</a><a class="seo-chip" href="/dosen/bela-fataya-azmi/">Bela Fataya Azmi</a><a class="seo-chip" href="/dosen/devi-wening-astari/">Devi Wening Astari</a></div>
+        </div>
+        <div class="seo-dir-group">
+          <h3>Mata Kuliah Kelas Terbanyak &mdash; <a href="/matkul/" style="text-transform:none;letter-spacing:0;">Lihat semua 381 matkul &rarr;</a></h3>
+          <div class="seo-chips"><a class="seo-chip" href="/matkul/rekayasa-perangkat-lunak/">Rekayasa Perangkat Lunak</a><a class="seo-chip" href="/matkul/fotografi/">Fotografi</a><a class="seo-chip" href="/matkul/bahasa-indonesia/">Bahasa Indonesia</a><a class="seo-chip" href="/matkul/multimedia/">Multimedia</a><a class="seo-chip" href="/matkul/jaringan-komputer/">Jaringan Komputer</a><a class="seo-chip" href="/matkul/pendidikan-pancasila/">Pendidikan Pancasila</a><a class="seo-chip" href="/matkul/e-commerce/">E-Commerce</a><a class="seo-chip" href="/matkul/kewarganegaraan/">Kewarganegaraan</a><a class="seo-chip" href="/matkul/algoritma-dan-pemrograman/">Algoritma dan Pemrograman</a><a class="seo-chip" href="/matkul/bahasa-inggris-i/">Bahasa Inggris I</a><a class="seo-chip" href="/matkul/metode-numerik/">Metode Numerik</a><a class="seo-chip" href="/matkul/struktur-data/">Struktur Data</a></div>
+        </div>
+        <div class="seo-dir-group">
+          <h3>Ruang Terpadat &mdash; <a href="/ruang/" style="text-transform:none;letter-spacing:0;">Lihat semua 71 ruang &rarr;</a></h3>
+          <div class="seo-chips"><a class="seo-chip" href="/ruang/l-2-3-3/">L 2.3.3</a><a class="seo-chip" href="/ruang/l-2-4-2/">L 2.4.2</a><a class="seo-chip" href="/ruang/04-02-01/">04.02.01</a><a class="seo-chip" href="/ruang/04-02-05/">04.02.05</a><a class="seo-chip" href="/ruang/05-02-01/">05.02.01</a><a class="seo-chip" href="/ruang/l-7-4-1/">L 7.4.1</a><a class="seo-chip" href="/ruang/l-7-5-2/">L 7.5.2</a><a class="seo-chip" href="/ruang/s-2-3-2/">S 2.3.2</a><a class="seo-chip" href="/ruang/04-02-02/">04.02.02</a><a class="seo-chip" href="/ruang/04-02-04/">04.02.04</a><a class="seo-chip" href="/ruang/04-03-03/">04.03.03</a><a class="seo-chip" href="/ruang/05-02-02/">05.02.02</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card seo-faq">
+      <div class="seo-dir-head"><h2>Pertanyaan Umum (FAQ)</h2></div>
+      <div class="seo-dir-body" style="gap:0;">
+        <details>
+          <summary>Bagaimana cara mencari jadwal dosen di AMIKOM?</summary>
+          <p>Ketik nama dosen (misalnya Kusrini atau Andi Sunyoto) di kolom pencarian fuzzy tab Semua Jadwal, atau buka halaman <a href="/dosen/">Direktori Dosen</a> untuk melihat halaman jadwal mengajar khusus setiap dosen.</p>
+        </details>
+        <details>
+          <summary>Bagaimana melihat jadwal per mata kuliah, program studi, atau ruang?</summary>
+          <p>Gunakan filter Program Studi, Angkatan, Kelas, atau Ruang di aplikasi interaktif, atau jelajahi halaman statis di <a href="/prodi/">/prodi/</a>, <a href="/matkul/">/matkul/</a>, dan <a href="/ruang/">/ruang/</a> yang berisi tabel jadwal lengkap dan matriks mingguan.</p>
+        </details>
+        <details>
+          <summary>Bagaimana cara cek ruang kuliah kosong di AMIKOM?</summary>
+          <p>Buka tab <strong>Cek Ruang Kosong</strong> lalu pilih Hari dan Sesi Jam (otomatis terisi waktu aktif di hari kerja). Daftar ruang kosong beserta tabel ruang terpakai langsung ditampilkan.</p>
+        </details>
+        <details>
+          <summary>Apa maksud filter Kelas (+ gabungan)?</summary>
+          <p>Saat Anda memilih satu kode kelas seperti <code>TK01</code>, aplikasi menampilkan jadwal kelas <code>S1TK01</code> beserta seluruh kelas gabungan tanpa nomor kelas di program studi yang sama (<code>S1TK-*</code>), sehingga jadwal kuliah Anda tetap lengkap.</p>
+        </details>
+      </div>
+    </div>
   </section>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -2309,6 +2526,31 @@ function updateAllTab(syncUrl = true) {
   }
 
   if (syncUrl) writeStateToURL();
+  updateDocumentMeta();
+}
+
+function updateDocumentMeta() {
+  const base = 'Jadwal Amikom 2026/2027 — Amikom Jadwal Kuliah Interaktif';
+  let title = base;
+  if (state.tab === 'all') {
+    const parts = [];
+    if (state.q && state.q.trim()) parts.push(`"${state.q.trim()}"`);
+    if (state.prodi) parts.push(state.prodi);
+    if (state.kelas && KELAS_BY_KEY.has(state.kelas)) parts.push(KELAS_BY_KEY.get(state.kelas).labelBase);
+    if (state.angkatan) parts.push(`Angkatan 20${state.angkatan}`);
+    if (state.hari) parts.push(state.hari);
+    if (state.ruang) parts.push(`Ruang ${state.ruang}`);
+    if (parts.length) title = `Jadwal ${parts.join(' · ')} — Jadwal Amikom 2026/2027`;
+  } else if (state.tab === 'room' && state.selectedRoom) {
+    title = `Jadwal Ruang ${state.selectedRoom} — Jadwal Amikom 2026/2027`;
+  } else if (state.tab === 'day' && state.selectedDay) {
+    title = `Jadwal Hari ${state.selectedDay} — Jadwal Amikom 2026/2027`;
+  } else if (state.tab === 'free') {
+    title = `Cek Ruang Kosong ${state.freeHari || ''} — Jadwal Amikom 2026/2027`.trim();
+  } else if (state.tab === 'today') {
+    title = `Jadwal Hari Ini (${getTodayName()}) — Jadwal Amikom 2026/2027`;
+  }
+  try { document.title = title; } catch (e) {}
 }
 
 window.goPage = function(p) {
@@ -2755,6 +2997,7 @@ function switchTab(name, syncUrl = true) {
   if (name === 'day') { renderDayPills(); renderDayContent(); }
   if (name === 'free') renderFreeFinder();
   if (syncUrl) writeStateToURL();
+  updateDocumentMeta();
 }
 window.switchTab = switchTab;
 
